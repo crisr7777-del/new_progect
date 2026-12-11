@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoiceClean</string>
+    <string name="tagline">Чистый голос без петлички</string>
+
+    <string name="step_video">1. Видео</string>
+    <string name="pick_video">Выбрать видео</string>
+    <string name="pick_another">Выбрать другое</string>
+    <string name="pick_file">или открыть файл (видео / аудио)</string>
+    <string name="kind_video">Видео · %1$s</string>
+    <string name="kind_audio">Аудио · %1$s</string>
+
+    <string name="step_mode">2. Обработка</string>
+    <string name="preset_home">Дом</string>
+    <string name="preset_street">Улица</string>
+    <string name="preset_soft">Мягко</string>
+    <string name="preset_custom">Свой</string>
+    <string name="hint_home">Для комнаты: убирает шум и гулкое эхо, делает голос ближе и плотнее.</string>
+    <string name="hint_street">Для улицы: максимально давит ветер, машины и толпу.</string>
+    <string name="hint_soft">Аккуратно: оставляет немного атмосферы, звучит естественнее.</string>
+    <string name="hint_custom">Ваши настройки. Двигайте ползунки.</string>
+    <string name="s_denoise">Подавление шума</string>
+    <string name="s_dereverb">Убрать эхо комнаты</string>
+    <string name="s_voice">Голос «как с петлички»</string>
+    <string name="s_level">Выровнять громкость</string>
+    <string name="loud">Громче (для соцсетей)</string>
+
+    <string name="start">Очистить звук</string>
+    <string name="stage_clean">Убираю шум и эхо…</string>
+    <string name="stage_level">Выравниваю громкость…</string>
+    <string name="stage_encode">Кодирую звук…</string>
+    <string name="stage_save">Собираю видео…</string>
+    <string name="percent">%1$d%%</string>
+    <string name="keep_open">Не закрывайте приложение до конца обработки.</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="result_title">Готово!</string>
+    <string name="result_info">Сохранено в %1$s · обработка заняла %2$d с</string>
+    <string name="before">До</string>
+    <string name="after">После</string>
+    <string name="play">Воспроизвести</string>
+    <string name="share">Поделиться</string>
+    <string name="open">Открыть</string>
+    <string name="no_app">Нет приложения, чтобы открыть файл</string>
+
+    <string name="tips">Советы для лучшего звука\n• Держите телефон ближе: 30–50 см от лица лучше, чем на вытянутой руке.\n• Микрофон телефона — внизу корпуса. Не закрывайте его пальцами.\n• В комнате с мебелью, коврами и шторами эха меньше, чем в пустой.\n• На улице встаньте спиной к ветру.</string>
+
+    <string name="err_open">Не удалось открыть файл.</string>
+    <string name="err_no_audio">В этом файле нет звуковой дорожки.</string>
+    <string name="err_codec">Телефон не умеет декодировать этот звук (%1$s).</string>
+    <string name="err_rate">Неподдерживаемая частота звука: %1$d Гц.</string>
+    <string name="err_encoder">Не удалось закодировать звук.</string>
+    <string name="err_video_format">Этот формат видео нельзя пересобрать (например, Dolby Vision). Попробуйте снять в обычном режиме.</string>
+    <string name="err_save">Не удалось сохранить результат. Проверьте свободное место.</string>
+    <string name="err_too_short">Видео слишком короткое.</string>
+    <string name="err_memory">Не хватило памяти. Попробуйте видео покороче.</string>
+    <string name="err_internal">Внутренняя ошибка обработки.</string>
+    <string name="err_generic">Ошибка: %1$s</string>
+</resources>

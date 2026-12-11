@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0E1014</color>
+    <color name="card">#171A21</color>
+    <color name="stroke">#262B35</color>
+    <color name="text">#F2F4F8</color>
+    <color name="text_dim">#9AA3B2</color>
+    <color name="accent">#5EEAD4</color>
+    <color name="accent2">#8B7CF6</color>
+    <color name="accent_container">#1E3A38</color>
+    <color name="on_accent">#06221F</color>
+    <color name="track">#2A303A</color>
+    <color name="player_bg">#000000</color>
+    <color name="ic_launcher_bg_start">#14B8A6</color>
+    <color name="ic_launcher_bg_end">#6D5DF0</color>
+</resources>
